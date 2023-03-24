@@ -6,6 +6,7 @@ In order to do that, first stop the docker engine
 
 ```
 sudo systemctl stop docker
+sudo systemctl stop docker.socket
 ```
 
 Prune and then delete the entire docker directory (not just the overlay2 folder):
