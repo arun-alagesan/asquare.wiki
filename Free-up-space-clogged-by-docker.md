@@ -4,16 +4,25 @@ Important note: it will stop and remove your instances, so you need to rebuild t
 
 In order to do that, first stop the docker engine
 
+```
 sudo systemctl stop docker
+```
+
 Prune and then delete the entire docker directory (not just the overlay2 folder):
 
+```
 docker system prune
 sudo rm -rf /var/lib/docker
-Restart docker:
+```
 
+Restart docker:
+```
 sudo systemctl start docker
+```
 The engine will restart without any images, containers, volumes, user created networks, or swarm state.
 
 Additionaly you can remove snap with:
 
+```
 sudo apt autoremove --purge snapd
+```
