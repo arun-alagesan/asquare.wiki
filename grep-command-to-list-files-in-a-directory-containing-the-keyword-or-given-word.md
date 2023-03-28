@@ -14,7 +14,8 @@ You must use the -l option to list file names whose contents mention a particula
 grep -l 'primary' *.c
 ```
 
-And combining -l and -R the command outputs only the matching files containing the searched word.
+# And combining -l and -R 
+The command outputs only the matching files containing the searched word.
 
 ``` ************
 / # grep -Rl "https://localhost:" /usr/share/nginx/html
